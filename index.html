@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Yash Arya — B.Tech Computer Science student exploring programming, AI, science and philosophy." name="description"/>
+<meta content="#05070b" name="theme-color"/>
+<title>Yash Arya — Personal Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<div aria-hidden="true" class="gold-sparkles"></div><!-- Soft moving background texture. It is decorative, not interactive. -->
+<div aria-hidden="true" class="background-glow"></div>
+<div aria-hidden="true" class="cursor-glow"></div>
+<div aria-hidden="true" class="grain"></div>
+<div aria-hidden="true" class="teleport-flash" id="teleportFlash"></div>
+<!-- Main navigation. The menu button is used on smaller screens. -->
+<header class="topbar">
+<nav aria-label="Main navigation" class="nav wrap">
+<a class="brand" data-page-link="home" href="#home">Y<span>A</span><i>.</i></a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menuToggle">
+<span></span><span></span>
+</button>
+<div class="nav-menu" id="navMenu"><a data-page-link="about" href="#about">About</a><a data-page-link="explore" href="#explore">Explore</a><a data-page-link="skills" href="#skills">Skills</a><a data-page-link="work" href="#work">Projects</a><a data-page-link="journey" href="#journey">Journey</a><a data-page-link="journal" href="#journal">Journal</a><a class="nav-contact" data-page-link="contact" href="#contact">Let's connect<span> ↗</span></a></div>
+</nav>
+</header>
+<main class="page-stage">
+<!-- Full-screen introduction. Large type creates the first impression. -->
+<section aria-hidden="false" class="hero wrap page-panel is-active" data-page-index="0" id="home">
+<div class="hero-kicker"><span class="pulse"></span> COMPUTER SCIENCE · LEARNING · BUILDING</div>
+<div class="hero-main">
+<div>
+<p class="hero-overline">HELLO, I'M</p>
+<h1><span class="name-first">Yash</span><br/><span class="name-last outline-text">Arya<span class="period">.</span></span></h1>
+</div>
+<div class="hero-side">
+<div class="hero-rule"></div>
+<p class="hero-role">Student of computer science.<br/>Explorer of ideas.</p>
+<p class="hero-intro">I like understanding how things work, asking better questions, and turning what I learn into things I can build.</p>
+<a aria-label="Teleport to About section" class="round-link" data-page-link="about" href="#about">↗</a>
+</div>
+</div>
+<div class="hero-bottom">
+<span>BASED IN INDIA · OPEN TO LEARNING &amp; COLLABORATION</span>
+<span class="scroll-label">SELECT A SECTION TO TELEPORT</span>
+</div>
+<div aria-hidden="true" class="hero-coordinate">IN / 01</div>
+</section>
+<!-- About section: a short personal introduction. -->
+<section aria-hidden="true" class="section wrap page-panel" data-motion="cinematic" data-page-index="1" id="about">
+<div class="section-index"><span>01</span> / ABOUT</div>
+<div class="about-layout">
+<h2 class="section-title">Learning to see<br/>things <em>more clearly.</em></h2>
+<div class="about-copy">
+<p class="lead">I'm a B.Tech Computer Science student building my foundations in programming and computer science.</p>
+<p>I enjoy exploring the ideas behind technology, not just learning how to use it. From programming and artificial intelligence to science and philosophy, I'm interested in the connections between things and the questions that move them forward.</p>
+<p>At this stage, I'm learning, experimenting, making mistakes, and building small projects that help turn concepts into understanding.</p>
+<div class="about-tags"><span>LEARN</span><span>QUESTION</span><span>EXPERIMENT</span><span>BUILD</span></div>
+</div>
+</div>
+</section>
+<!-- Explorer section focuses on interests and current learning. -->
+<section aria-hidden="true" class="section explorer-section page-panel" data-page-index="2" id="explore">
+<div class="wrap">
+<div class="section-index"><span>02</span> / THE EXPLORER</div>
+<div class="section-heading-row">
+<h2 class="section-title">Things I'm<br/><em>exploring.</em></h2>
+<p class="section-aside">A snapshot of the subjects, tools and questions I am spending time with.</p>
+</div>
+<div class="explore-grid">
+<article class="explore-card explore-large">
+<span class="card-number">01 / COMPUTING</span>
+<div class="explore-symbol symbol-code">&lt;/&gt;</div>
+<h3>Programming<br/>&amp; computer science</h3>
+<p>Learning Python, strengthening fundamentals, and understanding how software works beneath the surface.</p>
+<span class="card-foot">PYTHON · PROBLEM SOLVING · CS FOUNDATIONS</span>
+</article>
+<article class="explore-card">
+<span class="card-number">02 / FRONTIER</span>
+<div class="explore-symbol">✳</div>
+<h3>AI &amp; intelligent systems</h3>
+<p>Exploring machine learning, language models and the ideas behind intelligent systems.</p>
+<span class="card-foot">AI · ML · RESEARCH</span>
+</article>
+<article class="explore-card">
+<span class="card-number">03 / BIG QUESTIONS</span>
+<div class="explore-symbol">∞</div>
+<h3>Science &amp; philosophy</h3>
+<p>Thinking about reality, knowledge, consciousness and the relationship between science and philosophy.</p>
+<span class="card-foot">PHYSICS · MATHEMATICS · IDEAS</span>
+</article>
+</div>
+</div>
+</section>
+<!-- Skills dashboard shows learning areas without overstating proficiency. -->
+<section aria-hidden="true" class="section wrap page-panel" data-motion="skills" data-page-index="3" id="skills">
+<div class="section-index"><span>03</span> / TOOLKIT</div>
+<div class="section-heading-row">
+<h2 class="section-title">Learning in<br/><em>progress.</em></h2>
+<p class="section-aside">A growing toolkit. The labels describe my current learning stage, not professional certifications.</p>
+</div>
+<div class="skill-dashboard">
+<div class="skill-row"><span class="skill-no">01</span><div><h3>Python</h3><p>Core programming · functions · loops · data structures</p></div><span class="skill-status">LEARNING</span></div>
+<div class="skill-row"><span class="skill-no">02</span><div><h3>HTML / CSS / JavaScript</h3><p>Web structure · styling · browser interaction</p></div><span class="skill-status">LEARNING</span></div>
+<div class="skill-row"><span class="skill-no">03</span><div><h3>Git &amp; GitHub</h3><p>Version control · repositories · collaboration</p></div><span class="skill-status">PRACTISING</span></div>
+<div class="skill-row"><span class="skill-no">04</span><div><h3>Python libraries</h3><p>Pillow · pytesseract · image processing · OCR</p></div><span class="skill-status">PRACTISING</span></div>
+<div class="skill-row"><span class="skill-no">05</span><div><h3>Command-line tools</h3><p>FFmpeg · qrencode · media processing · QR code generation</p></div><span class="skill-status">EXPLORING</span></div>
+<div class="skill-row"><span class="skill-no">06</span><div><h3>AI / Machine Learning</h3><p>Concepts · models · tools · experimentation</p></div><span class="skill-status">EXPLORING</span></div>
+</div>
+</section>
+<!-- Project cards are examples of work. Replace links with real repository URLs. -->
+<section aria-hidden="true" class="section work-section page-panel" data-motion="projects" data-page-index="4" id="work">
+<div class="wrap">
+<div class="section-index"><span>04</span> / SELECTED WORK</div>
+<div class="section-heading-row">
+<h2 class="section-title">Small steps.<br/><em>Real builds.</em></h2>
+<p class="section-aside">A few things I have made while learning. Each project is a step towards understanding something more deeply.</p>
+</div>
+<div class="project-grid">
+<article class="project-card project-card-rps spotlight-card">
+<a aria-label="Play Rock Paper Scissors live" class="project-art art-rps" href="https://rockpaperscissorsdeploy.vercel.app" rel="noopener noreferrer" target="_blank">
+<span class="project-art-label">PYTHON / 001</span><span class="live-badge"><span></span> LIVE PROJECT</span><div aria-hidden="true" class="rps-icons">✊　✋　✌</div><span class="art-caption">MAKE YOUR MOVE · PLAY LIVE ↗</span>
+</a>
+<div class="project-details"><div class="project-topline"><span>INTERACTIVE GAME</span><span>01</span></div><h3>Rock Paper Scissors</h3><p>A playable web version of my Rock Paper Scissors project. Open the live game and try a round.</p><a class="project-link" href="https://rockpaperscissorsdeploy.vercel.app" rel="noopener noreferrer" target="_blank">PLAY THE LIVE GAME ↗</a></div>
+</article>
+<article class="project-card">
+<a aria-label="Open LLM Playground" class="project-art art-llm" href="https://llmplayground-alpha.vercel.app" rel="noopener noreferrer" target="_blank">
+<span class="project-art-label">AI / 002</span><div class="rps-icons">LLM<br/><span style="color:#a6ff00">PLAYGROUND</span></div><span class="art-caption">PROMPT · EXPERIMENT · OBSERVE</span>
+</a>
+<div class="project-details"><div class="project-topline"><span>AI / WEB PROJECT</span><span>02</span></div><h3>LLM Playground</h3><p>A separate playground for experimenting with language models and observing how prompts shape their responses.</p><a class="project-link" href="https://llmplayground-alpha.vercel.app" rel="noopener noreferrer" target="_blank">OPEN LLM PLAYGROUND ↗</a></div>
+</article>
+<article class="project-card">
+<a aria-label="Open LLM Pipeline Explorer" class="project-art art-pipeline" href="https://llmpipelineexplorer-tau.vercel.app" rel="noopener noreferrer" target="_blank">
+<span class="project-art-label">AI / 003</span><div class="rps-icons">LLM<span style="color:#a6ff00"> → </span>FLOW</div><span class="art-caption">EXPLORE THE PIPELINE</span>
+</a>
+<div class="project-details"><div class="project-topline"><span>AI / INTERACTIVE PROJECT</span><span>03</span></div><h3>LLM Pipeline Explorer</h3><p>A separate project for exploring the stages and components involved in an LLM pipeline.</p><a class="project-link" href="https://llmpipelineexplorer-tau.vercel.app" rel="noopener noreferrer" target="_blank">OPEN PIPELINE EXPLORER ↗</a></div>
+</article>
+</div>
+<p class="small-note">Each project has its own live site. More experiments and source code are on GitHub.</p>
+</div>
+</section>
+<!-- Learning timeline gives visitors a sense of the journey. -->
+<section aria-hidden="true" class="section wrap page-panel" data-page-index="5" id="journey">
+<div class="section-index"><span>05</span> / THE JOURNEY</div>
+<div class="section-heading-row">
+<h2 class="section-title">A work<br/><em>in progress.</em></h2>
+<p class="section-aside">Not a list of milestones to impress anyone. A record of what I'm learning and building along the way.</p>
+</div>
+<div class="timeline">
+<div class="timeline-item"><span class="timeline-mark">NOW</span><div><h3>Building the foundations</h3><p>Practising Python, learning Git and GitHub, and strengthening core computer science concepts.</p></div></div>
+<div class="timeline-item"><span class="timeline-mark">NEXT</span><div><h3>Building more substantial projects</h3><p>Applying what I learn through practical software projects and deeper experimentation.</p></div></div>
+<div class="timeline-item"><span class="timeline-mark">FUTURE</span><div><h3>Exploring AI and engineering</h3><p>Working towards a stronger understanding of AI, machine learning and intelligent systems.</p></div></div>
+</div>
+</section>
+<!-- Hobby section gives the site a personal touch beyond academics. -->
+<section aria-hidden="true" class="section hobby-section page-panel" data-page-index="6" id="hobby">
+<div class="wrap hobby-layout">
+<div>
+<div class="section-index"><span>06</span> / OFF THE KEYBOARD</div>
+<h2 class="section-title">A little room<br/>for <em>play.</em></h2>
+</div>
+<article class="hobby-card">
+<div aria-label="Matiks player profile" class="hobby-art matiks-profile">
+<img alt="Matiks profile showing Yash Arya and game scores" loading="lazy" src="assets/matiks-profile.webp"/>
+<span class="hobby-caption">MATIKS · PLAYER PROFILE</span>
+</div>
+<div class="hobby-copy"><span class="card-number">01 / FOR FUN</span><h3>Matiks</h3><p>Away from code, I enjoy Matiks for its mix of maths, memory, puzzles and strategy.</p></div>
+</article>
+</div>
+</section>
+<!-- Journal section is a simple starting point for future blog posts. -->
+<section aria-hidden="true" class="section wrap page-panel" data-page-index="7" id="journal">
+<div class="section-index"><span>07</span> / NOTES &amp; THOUGHTS</div>
+<div class="section-heading-row">
+<h2 class="section-title">The thinking<br/><em>corner.</em></h2>
+<p class="section-aside">A place for notes, lessons and ideas. Add a post whenever you have something worth sharing.</p>
+</div>
+<div class="journal-empty"><span>COMING INTO FOCUS</span><p>Learning notes, project breakdowns and thoughts on technology will live here.</p><span class="journal-line"></span></div>
+</section>
+<!-- Contact links: GitHub is linked to the supplied profile; replace remaining placeholders. -->
+<section aria-hidden="true" class="contact-section page-panel" data-page-index="8" id="contact">
+<div class="wrap contact-wrap">
+<div class="section-index"><span>08</span> / FIND ME</div>
+<p class="contact-eyebrow">HAVE AN IDEA, QUESTION OR PROJECT?</p>
+<h2>Let's start<br/>a <em>conversation.</em></h2>
+<p class="contact-intro">I'm happy to connect with fellow learners, developers and curious minds.</p>
+<div class="contact-links">
+<a href="mailto:aryasharin6538@gmail.com"><span>EMAIL</span><strong>aryasharin6538@gmail.com <b>↗</b></strong></a>
+<a aria-label="Visit Yash Arya's GitHub profile" class="github-contact" href="https://github.com/yasharya444" rel="noopener noreferrer" target="_blank">
+<span class="contact-brand"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.31-3.76-1.31-.51-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.63 2.15 3.35 1.52.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"></path></svg></span>
+<span>GITHUB</span><strong>github.com/yasharya444 ↗</strong>
+</a>
+</div>
+</div>
+</section>
+</main>
+<div class="edge-hint edge-hint-left" aria-hidden="true">← PREVIOUS</div><div class="edge-hint edge-hint-right" aria-hidden="true">NEXT →</div>
+<!-- Footer year is filled in automatically by JavaScript. -->
+<div aria-label="Page navigation" class="page-controls"><button aria-label="Previous page" class="page-arrow" id="prevPage" type="button">←</button><div class="page-status"><span id="pageCount">01 / 09</span><div class="page-progress"><span id="pageProgressFill"></span></div></div><button aria-label="Next page" class="page-arrow" id="nextPage" type="button">→</button></div><footer class="footer wrap">
+<a class="brand" data-page-link="home" href="#home">Y<span>A</span><i>.</i></a>
+<span>BUILT THROUGH QUESTIONS &amp; PRACTICE · © <span id="year"></span> YASH ARYA</span>
+<a data-page-link="home" href="#home">HOME ↑</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
